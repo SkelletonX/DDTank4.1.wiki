@@ -2,7 +2,7 @@
 * 2 Abra o **Microsoft SQL Server Management Studio**.
 * 3 Na barra de navegação esquerda, clique com o botão direito em Bancos de Dados e em **Restaurar Banco de Dados**
 ![](https://www.ibm.com/docs/pt-br/SS8JFY_9.2.0/com.ibm.lmt.doc/Inventory/admin/graphics/sqlrestore.gif)
-* 4 Na seção Origem, selecione # Dispositivo e clique no botão com três pontos.
+* 4 Na seção Origem, selecione **Dispositivo** e clique no botão com três pontos.
  ![](https://www.ibm.com/docs/pt-br/SS8JFY_9.2.0/com.ibm.lmt.doc/Inventory/admin/graphics/sqlrestore2.gif)
 * 5 Na janela pop-up que é aberta, clique em Incluir e procure o arquivo de backup. Clique em OK.
 * 6 No menu de navegação esquerdo, clique em Opções.
