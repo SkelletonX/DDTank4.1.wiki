@@ -1,4 +1,3 @@
-<Result value="true" message="Success!">
   <Item Grade="1" GP="0" Blood="500" />
   <Item Grade="2" GP="37" Blood="600" />
   <Item Grade="3" GP="162" Blood="700" />
@@ -49,4 +48,3 @@
   <Item Grade="48" GP="46321365" Blood="5550" />
   <Item Grade="49" GP="54660070" Blood="5600" />
   <Item Grade="50" GP="63832646" Blood="5650" />
-</Result>
