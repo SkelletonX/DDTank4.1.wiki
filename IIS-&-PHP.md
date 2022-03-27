@@ -6,6 +6,6 @@ Depois de entrar nessa opção é só pesquisar na lista de produtos por PHP e i
 
 Para roda web DDT: 
 
-* Versão PHP 7.4
+* Versão PHP 7.4 (https://windows.php.net/downloads/releases/php-7.4.28-nts-Win32-vc15-x64.zip)
 * Microsoft Drivers 5.9 (sqlsrv_php.dll)
 * CGI
